@@ -20,4 +20,5 @@ Amacı, genel kullanım için veri analizi ve görselleştirme yeteneklerini gö
 1. Terminal veya komut satırında repository’yi klonlayın:
 
 ```bash
-git clone https://github.com/kullanici_adi/genel-dashboard.git
+
+git clone https://github.com/beyzanurekici/genel-dashboard.git
